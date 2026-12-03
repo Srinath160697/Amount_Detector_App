@@ -94,7 +94,7 @@ export default function AmountHistoryTable({ records }: Props) {
                     <Text style={styles.cell}>{item.percentage}%</Text>
 
                     <Text style={styles.smallText}>
-                      dot +{formatAmount(item.percentageAmount)}
+                      +{formatAmount(item.percentageAmount)}
                     </Text>
                   </View>
 
