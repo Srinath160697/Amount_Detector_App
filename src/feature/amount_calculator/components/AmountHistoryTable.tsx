@@ -99,7 +99,7 @@ export default function AmountHistoryTable({ records }: Props) {
                   </View>
 
                   <Text style={[styles.cell, styles.kgColumn]}>
-                    {item.kg} kg
+                    {item.kg} kgs
                   </Text>
 
                   <Text style={[styles.cell, styles.packsColumn]}>
